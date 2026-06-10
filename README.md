@@ -3,12 +3,13 @@
 A modern, responsive Vue.js single-page application showcasing a curated collection of cooking courses from expert chefs.
 
 ## Screenshot
-c:\Users\Karabo\OneDrive - University of Cape Town\Pictures\Screenshots\Screenshot (22).png 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/37cb3b45-ab10-42ad-8246-1f2f760110eb" />
+
 
 ## Project Features
 - **Dynamic Cooking Courses Catalogue**: Browse 5 expertly-curated cooking courses.  
 - **Wishlist Functionality**: Save your favorite course with a single click.  
-- **Real-time Couter**: See your wishlist count update instantly in the header.  
+- **Real-time Counter**: See your wishlist count update instantly in the header.  
 - **Responsive Design**: Adapts beautifully between desktops, and mobile phones.  
 - **Professional Styling**: Muted brown, gold, and cream colour palette, for homey, yet professional feel.
 
