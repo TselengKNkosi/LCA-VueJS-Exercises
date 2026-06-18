@@ -3,7 +3,9 @@
 A vibrant, interactive Vue.js landing page showcasing ticket tiers for an annual food festival. The application features dynamic ticket cards, favouriting functionality, and a fun, modern design.
 
 ## Screenshot
-[Add screenshot after running the app]
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/29259322-e794-4717-a6c6-5d107eec8bf4" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3937dd86-81ef-46d0-9454-6ce77f5473c7" />
+
 
 ## Project Features
 
