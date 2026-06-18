@@ -1,0 +1,131 @@
+/* --- Import Bubble Font --- */
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Bubbles&display=swap');
+
+:root {
+  /* --- Bright, Fun Colour Palette --- */
+  /* Main, Accent, and Background Colours */
+  --orange: #ff6b35;
+  --blue: #004e89;
+  --green: #1dd1a1;
+  --lightOrange: #ffb347;
+  --lightBlue: #3498db;
+  --lightGreen: #55efc4;
+  --cleanBg: #fafafa;
+
+  /* Text Colours */
+  --darkText: #2c3e50;
+  --lightText: #7f8c8d;
+  --white: #ffffff;
+
+  /* Other Colours */
+  --shadow: rgba(0, 0, 0, 0.15);
+  --featuredBorder: #ff6b35;
+
+  /* -- Typography -- */
+  --bubbleFont: 'Rubik Bubbles', cursive;
+  --bodyFont: 'Times New Roman', sans-serif;
+}
+
+/* --- Global Styles --- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--bodyFont);
+  background-color: var(--cleanBg);
+  color: var(--darkText);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Bubble font for headings */
+h1, h2, h3 {
+  font-family: var(--bubbleFont);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  color: var(--orange);
+  text-shadow: 3px 3px 0px var(--blue);
+  transform: rotate(-2deg);
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--blue);
+}
+
+/* -- Creative Shapes + Page Decorations --*/
+
+/* squiggly line */
+.squiggle-top {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.squiggle-top::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 40px;
+  /*SVG - for scalability and reduce loading time*/
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 1000 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,50 Q250,0 500,50 T1000,50' stroke='%23FF6B35' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.7;
+}
+
+/* Floating Bacground shapes */
+.shapeCircle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+  z-index: 1;
+}
+
+.shapeCircle-orange {
+  background-color: var(--orange);
+}
+
+.shapeCircle-blue {
+  background-color: var(--blue);
+}
+
+.shapeCircle-green {
+  background-color: var(--green);
+}
+
+/* --- Responsive Base Styles --- */
+
+/* Tablet */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile Phone */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+}
