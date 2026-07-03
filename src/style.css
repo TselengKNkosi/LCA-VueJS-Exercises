@@ -1,0 +1,94 @@
+:root {
+  /* Primary Palette - Pastel Purple */
+  --palette-purple-dark: #6b5b95;
+  --palette-purple-mid: #9b8bb4;
+  --palette-purple-light: #d4cfe6;
+  --palette-purple-pale: #f0edf7;
+  
+  /* Secondary Palette - Off-White */
+  --palette-white: #ffffff;
+  --palette-off-white: #faf9f7;
+  
+  /* Accent Palette */
+  --palette-mint: #a8d5d3;
+  --palette-peach: #f4a89f;
+  --palette-slate: #7a7a88;
+  
+  /* Functional Palette */
+  --palette-text-primary: #3a3a4a;
+  --palette-text-secondary: #8a8a9a;
+  --palette-border: #e5e0f0;
+  --palette-shadow: rgba(107, 91, 149, 0.08);
+  --palette-error: #e8a1a1; 
+  --palette-success: #a8d5d3;
+  
+  /* Typography */
+  --font-heading: 'Segoe UI', 'Trebuchet MS', sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* General Page Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--palette-off-white);
+  color: var(--palette-text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--palette-text-primary);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+p {
+  margin-bottom: 0.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+/* General Responsive Stylings */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
