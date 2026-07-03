@@ -1,0 +1,107 @@
+:root {
+  /* Primary Colors - Forest & Nature */
+  --forest-dark: #1b2317;
+  --forest-mid: #2f3c27;
+  --forest-light: #899183;
+  
+  /* Neutral Colours */
+  --off-white: #f8f7f4;
+  --white: #ffffff;
+  --text-dark: #1b2317;
+  --text-light: #899183;
+  --border: #e5e0d8; 
+  
+  /* Functional Colors */
+  --accent: #b7c9e2;
+  --accent-light: #d6e0ef;
+  --shadow: rgba(26, 58, 42, 0.1);
+  --error: #d9534f;
+  --success: #5cb85c;
+  
+  /* Typography */
+  --font-body: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --font-display: 'Georgia', serif;
+}
+
+/* Page General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--off-white);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Typography Applied */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+p {
+  margin-bottom: 0.5rem;
+}
+
+/* Links and Buttons General Stylings */
+a {
+  color: var(--forest-mid);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
