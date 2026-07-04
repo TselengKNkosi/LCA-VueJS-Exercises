@@ -1,0 +1,59 @@
+:root {
+  /* --- Colour Palette ---*/
+  --darkBrown: #5a4a42;
+  --warmBrown: #8b6f47;
+  --lightBrown: #a89070;
+  --luxuryGold: #d4af37;
+  --softGold: #dcc17a;
+  --cream: #f5f1e8;
+  --offWhite: #faf8f3;
+  --soldOut: #c9a876;
+  --shadow: rgba(90, 74, 66, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Segoe UI', serif;
+  background-color: var(--cream);
+  color: var(--darkBrown);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  color: var(--darkBrown);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
